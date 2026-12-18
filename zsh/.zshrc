@@ -36,3 +36,11 @@ export PATH="/opt/homebrew/opt/libpq/bin:$PATH"
 export PATH="/Users/timohahaa/Library/Python/3.9/bin:$PATH"
 
 . "$HOME/.local/bin/env"
+
+# pnpm
+export PNPM_HOME="/Users/timohahaa/Library/pnpm"
+case ":$PATH:" in
+  *":$PNPM_HOME/bin:"*) ;;
+  *) export PATH="$PNPM_HOME/bin:$PATH" ;;
+esac
+# pnpm end

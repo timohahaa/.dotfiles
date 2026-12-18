@@ -9,6 +9,8 @@ alias jpn='/home/timohahaa/.local/bin/jupyter-notebook'
 
 alias fpr='ffprobe -print_format json -show_format -show_streams'
 
+alias cld='claude'
+
 
 # ZSH
 alias d='dirs -v'

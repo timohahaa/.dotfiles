@@ -22,7 +22,6 @@ local colorschemes = {
   "tokyonight-storm",
   "kanagawa-wave",
   "catppuccin-mocha",
-  "flow",
   "duskfox",
   "nordfox",
   "terafox",
@@ -32,7 +31,6 @@ local colorschemes = {
   "sequoia",
   "sequoia-night",
   "sequoia-insomnia",
-  "sphere",
   "yueye",
 }
 

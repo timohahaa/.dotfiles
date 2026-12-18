@@ -102,17 +102,15 @@ require("lazy").setup({
   "folke/tokyonight.nvim",
   { "rose-pine/neovim", name = "rose-pine" },
   "EdenEast/nightfox.nvim",
-  'aliqyan-21/darkvoid.nvim',
-  "0xstepit/flow.nvim",
   'bettervim/yugen.nvim',
-  "love-pengy/lillilac.nvim",
   'marko-cerovac/material.nvim',
   "biisal/blackhole",
   "forest-nvim/sequoia.nvim",
-  "devoc09/sphere.vim",
   "74k1/yueye.nvim",
   "Abstract-IDE/Abstract-cs",
-  'mathofprimes/nightvision-nvim',
+  "kvrohit/rasmus.nvim",
+  "n1ghtmare/noirblaze-vim",
+  "sontungexpt/witch",
   -------------------------------------------------------------
   -- ui stuff: file explorer, lualine, tabs, highlights, etc --
   -------------------------------------------------------------
@@ -222,5 +220,17 @@ require("lazy").setup({
     config = function()
       require('plugins/mini-move')
     end
+  },
+  {
+    "sindrets/diffview.nvim",
+    dependencies = { "nvim-lua/plenary.nvim" },
+    cmd = {
+      "DiffviewOpen", "DiffviewClose",
+      "DiffviewToggleFiles", "DiffviewFocusFiles",
+      "DiffviewFileHistory",
+    },
+    config = function()
+      require("diffview").setup({})
+    end,
   },
 })
