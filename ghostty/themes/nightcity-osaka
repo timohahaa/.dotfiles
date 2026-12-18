@@ -1,0 +1,24 @@
+# nightcity-osaka for Ghostty
+# Generated from kyuna0312/nightcity.nvim lua/nightcity/colors.lua
+background = #001014
+foreground = #839495
+cursor-color = #2aa298
+cursor-text = #001014
+selection-background = #0c313b
+selection-foreground = #a6b6b6
+palette = 0=#00141a
+palette = 1=#dc312e
+palette = 2=#859900
+palette = 3=#b28600
+palette = 4=#2f879d
+palette = 5=#d33682
+palette = 6=#2aa298
+palette = 7=#839495
+palette = 8=#22464f
+palette = 9=#ca4c16
+palette = 10=#15b8ae
+palette = 11=#b28600
+palette = 12=#5a8c9e
+palette = 13=#9c7fd2
+palette = 14=#4fd1c5
+palette = 15=#a6b6b6

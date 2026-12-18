@@ -111,6 +111,8 @@ require("lazy").setup({
   "kvrohit/rasmus.nvim",
   "n1ghtmare/noirblaze-vim",
   "sontungexpt/witch",
+  "heyoub/brass-lasers",
+  "kyuna0312/nightcity.nvim",
   -------------------------------------------------------------
   -- ui stuff: file explorer, lualine, tabs, highlights, etc --
   -------------------------------------------------------------

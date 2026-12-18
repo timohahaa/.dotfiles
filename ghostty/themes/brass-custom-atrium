@@ -1,0 +1,25 @@
+# brass-custom-atrium for Ghostty
+# Built from brass-lasers colors/brass-lasers-atrium.lua (nvim palette), not the upstream Ghostty port.
+# ansi: 1=red 2=lime 3=brass 4=blue 5=cyan 6=pink
+background = #151c1b
+foreground = #e6dfca
+cursor-color = #79c9c3
+cursor-text = #151c1b
+selection-background = #04a19a
+selection-foreground = #e9e4d6
+palette = 0=#293331
+palette = 1=#e07b7b
+palette = 2=#a6c6a0
+palette = 3=#e7ad70
+palette = 4=#8fb0e0
+palette = 5=#c4a2d8
+palette = 6=#79c9c3
+palette = 7=#a4bdb9
+palette = 8=#7e8f88
+palette = 9=#e69595
+palette = 10=#b8d1b3
+palette = 11=#ecbd8d
+palette = 12=#a5c0e6
+palette = 13=#d0b5e0
+palette = 14=#94d4cf
+palette = 15=#e9e4d6

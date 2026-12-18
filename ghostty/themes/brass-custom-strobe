@@ -1,0 +1,25 @@
+# brass-custom-strobe for Ghostty
+# Built from brass-lasers colors/brass-lasers-strobe.lua (nvim palette), not the upstream Ghostty port.
+# ansi: 1=red 2=lime 3=brass 4=blue 5=pink 6=cyan
+background = #050507
+foreground = #fdf8ec
+cursor-color = #ff5fdc
+cursor-text = #050507
+selection-background = #9c4c87
+selection-foreground = #ffffff
+palette = 0=#1d1d24
+palette = 1=#fe6679
+palette = 2=#86ff6a
+palette = 3=#ffe24d
+palette = 4=#8ab4ff
+palette = 5=#ff5fdc
+palette = 6=#2ee8ff
+palette = 7=#c3c4cf
+palette = 8=#b9b4cf
+palette = 9=#fe8594
+palette = 10=#9eff88
+palette = 11=#ffe871
+palette = 12=#a1c3ff
+palette = 13=#ff7fe3
+palette = 14=#58edff
+palette = 15=#ffffff

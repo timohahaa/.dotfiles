@@ -1,0 +1,25 @@
+# brass-custom-4am for Ghostty
+# Built from brass-lasers colors/brass-lasers-4am.lua (nvim palette), not the upstream Ghostty port.
+# ansi: 1=red 2=lime 3=brass 4=blue 5=pink 6=cyan
+background = #0e0a17
+foreground = #e6dcf5
+cursor-color = #ff3d9a
+cursor-text = #0e0a17
+selection-background = #6a2c9a
+selection-foreground = #efe6d5
+palette = 0=#2a1f47
+palette = 1=#ff4d6d
+palette = 2=#b6ff5c
+palette = 3=#ffb627
+palette = 4=#7c8cff
+palette = 5=#ff3d9a
+palette = 6=#3df2e0
+palette = 7=#b9add9
+palette = 8=#857ab0
+palette = 9=#ff718a
+palette = 10=#c5ff7d
+palette = 11=#ffc552
+palette = 12=#96a3ff
+palette = 13=#ff64ae
+palette = 14=#64f5e6
+palette = 15=#efe6d5

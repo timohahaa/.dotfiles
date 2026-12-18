@@ -9,4 +9,4 @@ require('colorschemes/rose-pine')
 require('colorschemes/nightfox')
 require('colorschemes/material')
 
-vim.cmd.colorscheme "carbonfox"
+vim.cmd.colorscheme "nightcity-mix"

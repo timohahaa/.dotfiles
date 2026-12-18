@@ -1,9 +1,7 @@
 font-family = "Hack Nerd Font Mono"
 font-size = 16
 
-#theme = MaterialOcean
-#theme = terafox
-theme = carbonfox
+theme = nightcity-mix
 
 cursor-style = block
 shell-integration-features = no-cursor

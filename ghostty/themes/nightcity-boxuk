@@ -1,0 +1,24 @@
+# nightcity-boxuk for Ghostty
+# Generated from kyuna0312/nightcity.nvim lua/nightcity/colors.lua
+background = #111519
+foreground = #b8c7cc
+cursor-color = #017c9d
+cursor-text = #111519
+selection-background = #113641
+selection-foreground = #e6e6e6
+palette = 0=#161e22
+palette = 1=#f77669
+palette = 2=#019d76
+palette = 3=#ffcb6e
+palette = 4=#017c9d
+palette = 5=#b750ae
+palette = 6=#15b8ae
+palette = 7=#b8c7cc
+palette = 8=#303b47
+palette = 9=#ff8a80
+palette = 10=#15b8ae
+palette = 11=#ffd68a
+palette = 12=#2f9dc0
+palette = 13=#c77dbf
+palette = 14=#4fd8ce
+palette = 15=#e6e6e6

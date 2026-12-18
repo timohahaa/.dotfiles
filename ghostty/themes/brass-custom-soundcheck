@@ -1,0 +1,25 @@
+# brass-custom-soundcheck for Ghostty
+# Built from brass-lasers colors/brass-lasers-soundcheck.lua (nvim palette), not the upstream Ghostty port.
+# ansi: 1=red 2=lime 3=brass 4=blue 5=pink 6=cyanLight
+background = #18181b
+foreground = #dedeea
+cursor-color = #e580b3
+cursor-text = #18181b
+selection-background = #4297a7
+selection-foreground = #e4e4e7
+palette = 0=#34343c
+palette = 1=#e77f7c
+palette = 2=#55bf70
+palette = 3=#f0c25f
+palette = 4=#71a6e7
+palette = 5=#e580b3
+palette = 6=#87e4f1
+palette = 7=#b5b5c0
+palette = 8=#808089
+palette = 9=#ec9996
+palette = 10=#77cc8d
+palette = 11=#f3ce7f
+palette = 12=#8db8ec
+palette = 13=#ea99c2
+palette = 14=#9fe9f4
+palette = 15=#e4e4e7

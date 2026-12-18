@@ -1,0 +1,25 @@
+# brass-custom-midnight for Ghostty
+# Built from brass-lasers colors/brass-lasers-midnight.lua (nvim palette), not the upstream Ghostty port.
+# ansi: 1=red 2=afterglow 3=brass 4=cyan 5=peach 6=cyanLight
+background = #0e1526
+foreground = #d1e2ff
+cursor-color = #ff9f43
+cursor-text = #0e1526
+selection-background = #3f8ad0
+selection-foreground = #dfe7f4
+palette = 0=#1d2f5c
+palette = 1=#ff5c6c
+palette = 2=#9be3a0
+palette = 3=#f5d76e
+palette = 4=#6cb6ff
+palette = 5=#f0b8ff
+palette = 6=#8fdcff
+palette = 7=#aab7d4
+palette = 8=#7486a6
+palette = 9=#ff7d89
+palette = 10=#afe9b3
+palette = 11=#f7df8b
+palette = 12=#89c5ff
+palette = 13=#f3c6ff
+palette = 14=#a5e3ff
+palette = 15=#dfe7f4

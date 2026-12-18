@@ -1,0 +1,24 @@
+# nightcity-mix for Ghostty
+# Generated from kyuna0312/nightcity.nvim lua/nightcity/colors.lua
+background = #0c1217
+foreground = #b6c5d3
+cursor-color = #2bbcd5
+cursor-text = #0c1217
+selection-background = #1d354d
+selection-foreground = #dce2e8
+palette = 0=#0d151d
+palette = 1=#f65162
+palette = 2=#49d575
+palette = 3=#f2c74b
+palette = 4=#4486d5
+palette = 5=#e446bc
+palette = 6=#2dcad8
+palette = 7=#b8c6d7
+palette = 8=#2b3851
+palette = 9=#fa70a7
+palette = 10=#4deda4
+palette = 11=#f9dc6d
+palette = 12=#6fa1ec
+palette = 13=#ed7dde
+palette = 14=#5bf4f1
+palette = 15=#e2e9f4

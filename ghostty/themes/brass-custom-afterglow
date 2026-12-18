@@ -1,0 +1,25 @@
+# brass-custom-afterglow for Ghostty
+# Built from brass-lasers colors/brass-lasers-afterglow.lua (nvim palette), not the upstream Ghostty port.
+# ansi: 1=red 2=afterglow 3=brassLight 4=blue 5=brass 6=cyanLight
+background = #1d1418
+foreground = #f3ddca
+cursor-color = #ff7a6b
+cursor-text = #1d1418
+selection-background = #ca6559
+selection-foreground = #f4e4d6
+palette = 0=#432b36
+palette = 1=#ff5f6d
+palette = 2=#a8dcb4
+palette = 3=#f7d28c
+palette = 4=#8fb8ff
+palette = 5=#f29bb2
+palette = 6=#aecdff
+palette = 7=#cab0bb
+palette = 8=#9a8089
+palette = 9=#ff7f8a
+palette = 10=#b9e3c3
+palette = 11=#f9dba3
+palette = 12=#a5c6ff
+palette = 13=#f5afc1
+palette = 14=#bed7ff
+palette = 15=#f4e4d6
