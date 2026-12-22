@@ -8,5 +8,6 @@ require('colorschemes/tokyonight')
 require('colorschemes/rose-pine')
 require('colorschemes/nightfox')
 require('colorschemes/material')
+require('colorschemes/nightcity')
 
 vim.cmd.colorscheme "nightcity-mix"
